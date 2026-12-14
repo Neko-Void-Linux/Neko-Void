@@ -1,0 +1,9 @@
+[Default Applications]
+text/html=firefox.desktop
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
+x-scheme-handler/about=firefox.desktop
+x-scheme-handler/unknown=firefox.desktop
+inode/directory=pcmanfm-qt.desktop
+x-scheme-handler/discord=vesktop.desktop
+image/svg+xml=lximage-qt.desktop

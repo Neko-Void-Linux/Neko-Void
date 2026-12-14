@@ -37,6 +37,7 @@ binds {
     Mod+Ctrl+Down  { move-window-down; }
     Mod+Ctrl+Up    { move-window-up; }
     Mod+Ctrl+Right { move-column-right; }
+<<<<<<< HEAD
     Mod+Ctrl+H     { move-column-left; }
     Mod+Ctrl+J     { move-window-down; }
     Mod+Ctrl+K     { move-window-up; }
@@ -49,6 +50,13 @@ binds {
     // Mod+Ctrl+J     { move-window-down-or-to-workspace-down; }
     // Mod+Ctrl+K     { move-window-up-or-to-workspace-up; }
 
+=======
+    Mod+Ctrl+J     { move-column-left; }
+    Mod+Ctrl+K     { move-window-down; }
+    Mod+Ctrl+I     { move-window-up; }
+    Mod+Ctrl+L     { move-column-right; }
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     Mod+Home { focus-column-first; }
     Mod+End  { focus-column-last; }
     Mod+Ctrl+Home { move-column-to-first; }
@@ -76,7 +84,11 @@ binds {
     Mod+Ctrl+Page_Down { move-column-to-workspace-down; }
     Mod+Ctrl+Page_Up   { move-column-to-workspace-up; }
     Mod+Ctrl+U         { move-column-to-workspace-down; }
+<<<<<<< HEAD
     Mod+Ctrl+I         { move-column-to-workspace-up; }
+=======
+    Mod+Ctrl+O         { move-column-to-workspace-up; }
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
     // Alternatively, there are commands to move just a single window:
     // Mod+Ctrl+Page_Down { move-window-to-workspace-down; }
@@ -85,7 +97,11 @@ binds {
     Mod+Shift+Page_Down { move-workspace-down; }
     Mod+Shift+Page_Up   { move-workspace-up; }
     Mod+Shift+U         { move-workspace-down; }
+<<<<<<< HEAD
     Mod+Shift+I         { move-workspace-up; }
+=======
+    Mod+Shift+O         { move-workspace-up; }
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
     // You can bind mouse wheel scroll ticks using the following syntax.
     // These binds will change direction based on the natural-scroll setting.
@@ -127,6 +143,10 @@ binds {
     //
     // For example, with 2 workspaces + 1 empty, indices 3, 4, 5 and so on
     // will all refer to the 3rd workspace.
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     Mod+1 { focus-workspace 1; }
     Mod+2 { focus-workspace 2; }
     Mod+3 { focus-workspace 3; }
@@ -136,6 +156,10 @@ binds {
     Mod+7 { focus-workspace 7; }
     Mod+8 { focus-workspace 8; }
     Mod+9 { focus-workspace 9; }
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     Mod+Ctrl+1 { move-column-to-workspace 1; }
     Mod+Ctrl+2 { move-column-to-workspace 2; }
     Mod+Ctrl+3 { move-column-to-workspace 3; }
@@ -161,6 +185,15 @@ binds {
     Mod+Shift+Right { consume-or-expel-window-right; }
     Mod+Shift+Up    { move-window-up; }
     Mod+Shift+Down  { move-window-down; }
+<<<<<<< HEAD
+=======
+    
+    Mod+Shift+J  { consume-or-expel-window-left; }
+    Mod+Shift+L  { consume-or-expel-window-right; }
+    Mod+Shift+I  { move-window-up; }
+    Mod+Shift+K  { move-window-down; }
+    
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     Mod+G  { consume-window-into-column; }
     Mod+H  { expel-window-from-column; }
 

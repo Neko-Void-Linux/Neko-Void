@@ -9,10 +9,21 @@ requires_path = "~/.vscode"
 
 [templates.vscode_codium]
 input_path = "vscode.json"
+<<<<<<< HEAD
 output_path = "~/.vscode-oss/extensions/noctalia.noctaliatheme-0.0.5-universal/themes/NoctaliaTheme-color-theme.json"
+=======
+output_path = [
+	"~/.vscode-oss/extensions/noctalia.noctaliatheme-0.0.5-universal/themes/NoctaliaTheme-color-theme.json",
+	"~/.vscode-oss/extensions/noctalia.noctaliatheme-0.0.5/themes/NoctaliaTheme-color-theme.json",
+]
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 requires_path = "~/.vscode-oss"
 
 [templates.antigravity_ide]
 input_path = "vscode.json"
 output_path = "~/.antigravity-ide/extensions/noctalia.noctaliatheme-0.0.5-universal/themes/NoctaliaTheme-color-theme.json"
+<<<<<<< HEAD
 requires_path = "~/.antigravity-ide"
+=======
+requires_path = "~/.antigravity-ide"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

@@ -54,6 +54,26 @@
     "frame_rate": {
       "label": "Taxa de Quadros"
     },
+<<<<<<< HEAD
+=======
+    "glyph_idle": {
+      "label": "Símbolo: Inativo"
+    },
+    "glyph_pending": {
+      "description": "Exibido enquanto uma gravação ou buffer de replay está iniciando.",
+      "label": "Símbolo: Iniciando"
+    },
+    "glyph_recording": {
+      "label": "Símbolo: Gravando"
+    },
+    "glyph_replaying": {
+      "label": "Símbolo: Buffer de Replay"
+    },
+    "glyph_unavailable": {
+      "description": "Exibido quando o gpu-screen-recorder não está instalado.",
+      "label": "Símbolo: Indisponível"
+    },
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "hide_inactive": {
       "label": "Ocultar Widget Quando Inativo"
     },
@@ -103,6 +123,13 @@
         "vp9": "VP9"
       }
     },
+<<<<<<< HEAD
+=======
+    "video_qp": {
+      "description": "Valores mais baixos produzem maior qualidade e arquivos maiores.",
+      "label": "Qualidade do Vídeo (QP)"
+    },
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "video_source": {
       "description": "Modo de captura do GPU Screen Recorder; \"Focado\" grava o monitor em foco do Noctalia",
       "label": "Fonte de Vídeo",

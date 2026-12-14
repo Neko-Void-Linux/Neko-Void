@@ -44,7 +44,11 @@ load_translations() {
     case "$LANG_ID" in
         es)
             T=(
+<<<<<<< HEAD
                 [TITLE]="Gestor de Teclado"
+=======
+                [TITLE]="Gestor de Keymap de Niri"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
                 [CURRENT]="Estado actual"
                 [CHOOSE_OPT]="Elige una opción"
                 [SET_LAYOUT]="Configurar Layout"
@@ -82,7 +86,11 @@ load_translations() {
             ;;
         *)
             T=(
+<<<<<<< HEAD
                 [TITLE]="Niri Keyboard Manager"
+=======
+                [TITLE]="Niri Keymap Manager"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
                 [CURRENT]="Current status"
                 [CHOOSE_OPT]="Choose an option"
                 [SET_LAYOUT]="Configure Layout"

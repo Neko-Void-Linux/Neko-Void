@@ -1,0 +1,10 @@
+[General]
+ocrLanguages=equ
+
+[ImageSave]
+lastImageSaveAsLocation=file:///home/jmx1/Documents/Screenshot_20261202_143430.png
+lastImageSaveLocation=file:///home/jmx1/Documents/Screenshot_20261202_143430.png
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+translatedScreencastsFolder=Screencasts

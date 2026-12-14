@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 [Plugins]
 baloosearchEnabled=false
+=======
+[Plugins][Favorites]
+plugins=krunner_sessions,krunner_powerdevil,krunner_services,krunner_systemsettings
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

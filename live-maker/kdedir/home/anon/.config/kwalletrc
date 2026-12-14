@@ -1,3 +1,6 @@
 [Wallet]
 First Use=false
+<<<<<<< HEAD
 Enabled=false
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

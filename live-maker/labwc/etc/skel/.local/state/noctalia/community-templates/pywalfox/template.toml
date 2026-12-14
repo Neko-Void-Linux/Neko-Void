@@ -5,4 +5,8 @@ category = "browser"
 [templates.pywalfox]
 input_path = "pywalfox.json"
 output_path = "$XDG_CACHE_HOME/wal/colors.json"
+<<<<<<< HEAD
 post_hook = "bash '{{ config_dir }}/apply.sh' {{ mode }}"
+=======
+post_action = "firefox-theme"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

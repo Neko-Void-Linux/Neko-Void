@@ -1,0 +1,331 @@
+[$General]
+LastSerial=304
+
+[ActivityManager]
+switch-to-activity-90eecd3d-45f5-4030-90a9-c1268d6818d8=190
+
+[KDE Keyboard Layout Switcher]
+Switch to Last-Used Keyboard Layout=180
+Switch to Next Keyboard Layout=181
+
+[kmix]
+decrease_microphone_volume=182
+decrease_volume=183
+decrease_volume_small=184
+increase_microphone_volume=185
+increase_volume=186
+increase_volume_small=187
+mic_mute=188
+mute=189
+push_to_talk=276
+
+[ksmserver]
+Halt Without Confirmation=231
+Lock Session=232
+Log Out=233
+Log Out Without Confirmation=234
+LogOut=235
+Reboot=236
+Reboot Without Confirmation=237
+Shut Down=238
+
+[kwin]
+Activate Window Demanding Attention=1
+ClearLastMouseMark=288
+ClearMouseMarks=287
+Cube=290
+Cycle Overview=2
+Cycle Overview Opposite=3
+Decrease Opacity=4
+Edit Tiles=5
+Expose=6
+ExposeAll=7
+ExposeClass=8
+ExposeClassCurrentDesktop=9
+Grid View=10
+Increase Opacity=11
+Kill Window=12
+MinimizeAll=291
+MinimizeAllActiveScreen=292
+Move Tablet to Next LogicalOutput=273
+MoveMouseToCenter=13
+MoveMouseToFocus=14
+MoveZoomDown=15
+MoveZoomLeft=16
+MoveZoomRight=17
+MoveZoomUp=18
+Overview=19
+Setup Window Shortcut=20
+Show Desktop=21
+Suspend Compositing=22
+Switch One Desktop Down=23
+Switch One Desktop Up=24
+Switch One Desktop to the Left=25
+Switch One Desktop to the Right=26
+Switch Window Down=27
+Switch Window Left=28
+Switch Window Right=29
+Switch Window Up=30
+Switch to Desktop 1=31
+Switch to Desktop 10=32
+Switch to Desktop 11=33
+Switch to Desktop 12=34
+Switch to Desktop 13=35
+Switch to Desktop 14=36
+Switch to Desktop 15=37
+Switch to Desktop 16=38
+Switch to Desktop 17=39
+Switch to Desktop 18=40
+Switch to Desktop 19=41
+Switch to Desktop 2=42
+Switch to Desktop 20=43
+Switch to Desktop 21=44
+Switch to Desktop 22=45
+Switch to Desktop 23=46
+Switch to Desktop 24=47
+Switch to Desktop 25=48
+Switch to Desktop 3=49
+Switch to Desktop 4=50
+Switch to Desktop 5=51
+Switch to Desktop 6=52
+Switch to Desktop 7=53
+Switch to Desktop 8=54
+Switch to Desktop 9=55
+Switch to Next Desktop=56
+Switch to Next Screen=57
+Switch to Previous Desktop=58
+Switch to Previous Screen=59
+Switch to Screen 0=60
+Switch to Screen 1=61
+Switch to Screen 2=62
+Switch to Screen 3=63
+Switch to Screen 4=64
+Switch to Screen 5=65
+Switch to Screen 6=66
+Switch to Screen 7=67
+Switch to Screen Above=68
+Switch to Screen Below=69
+Switch to Screen to the Left=70
+Switch to Screen to the Right=71
+Toggle Night Color=72
+Toggle Show Compositing=274
+Toggle Window Raise/Lower=73
+ToggleCurrentThumbnail=289
+ToggleMouseClick=286
+Walk Through Windows=74
+Walk Through Windows (Reverse)=75
+Walk Through Windows Alternative=76
+Walk Through Windows Alternative (Reverse)=77
+Walk Through Windows of Current Application=78
+Walk Through Windows of Current Application (Reverse)=79
+Walk Through Windows of Current Application Alternative=80
+Walk Through Windows of Current Application Alternative (Reverse)=81
+Window Above Other Windows=82
+Window Below Other Windows=83
+Window Close=84
+Window Custom Quick Tile Bottom=85
+Window Custom Quick Tile Left=86
+Window Custom Quick Tile Right=87
+Window Custom Quick Tile Top=88
+Window Fullscreen=89
+Window Grow Horizontal=90
+Window Grow Vertical=91
+Window Lower=92
+Window Maximize=93
+Window Maximize Horizontal=94
+Window Maximize Vertical=95
+Window Minimize=96
+Window Move=97
+Window Move Center=98
+Window No Border=99
+Window On All Desktops=100
+Window One Desktop Down=101
+Window One Desktop Up=102
+Window One Desktop to the Left=103
+Window One Desktop to the Right=104
+Window One Screen Down=105
+Window One Screen Up=106
+Window One Screen to the Left=107
+Window One Screen to the Right=108
+Window Operations Menu=109
+Window Pack Down=110
+Window Pack Left=111
+Window Pack Right=112
+Window Pack Up=113
+Window Quick Tile Bottom=114
+Window Quick Tile Bottom Left=115
+Window Quick Tile Bottom Right=116
+Window Quick Tile Left=117
+Window Quick Tile Right=118
+Window Quick Tile Top=119
+Window Quick Tile Top Left=120
+Window Quick Tile Top Right=121
+Window Raise=122
+Window Resize=123
+Window Restore=272
+Window Shade=124
+Window Shrink Horizontal=125
+Window Shrink Vertical=126
+Window to Desktop 1=127
+Window to Desktop 10=128
+Window to Desktop 11=129
+Window to Desktop 12=130
+Window to Desktop 13=131
+Window to Desktop 14=132
+Window to Desktop 15=133
+Window to Desktop 16=134
+Window to Desktop 17=135
+Window to Desktop 18=136
+Window to Desktop 19=137
+Window to Desktop 2=138
+Window to Desktop 20=139
+Window to Desktop 21=140
+Window to Desktop 22=141
+Window to Desktop 23=142
+Window to Desktop 24=143
+Window to Desktop 25=144
+Window to Desktop 3=145
+Window to Desktop 4=146
+Window to Desktop 5=147
+Window to Desktop 6=148
+Window to Desktop 7=149
+Window to Desktop 8=150
+Window to Desktop 9=151
+Window to Next Desktop=152
+Window to Next Screen=153
+Window to Previous Desktop=154
+Window to Previous Screen=155
+Window to Screen 0=156
+Window to Screen 1=157
+Window to Screen 2=158
+Window to Screen 3=159
+Window to Screen 4=160
+Window to Screen 5=161
+Window to Screen 6=162
+Window to Screen 7=163
+disableInputCapture=275
+minimizeAllOthers=293
+minimizeAllOthersActiveScreen=294
+view_actual_size=164
+view_zoom_in=165
+view_zoom_out=166
+
+[mediacontrol]
+mediavolumedown=219
+mediavolumeup=220
+nextmedia=221
+pausemedia=222
+playmedia=223
+playpausemedia=224
+previousmedia=225
+seekbackwardmedia=226
+seekbackwardmedialong=227
+seekforwardmedia=228
+seekforwardmedialong=229
+stopmedia=230
+
+[org_kde_powerdevil]
+Decrease Keyboard Brightness=167
+Decrease Screen Brightness=168
+Decrease Screen Brightness Small=169
+Hibernate=170
+Increase Keyboard Brightness=171
+Increase Screen Brightness=172
+Increase Screen Brightness Small=173
+PowerDown=174
+PowerOff=175
+Sleep=176
+Toggle Keyboard Backlight=177
+Turn Off Screen=178
+powerProfile=179
+
+[plasmashell]
+Slideshow Wallpaper Next Image=191
+activate application launcher=192
+activate next task manager entry=278
+activate previous task manager entry=277
+activate task manager entry 1=193
+activate task manager entry 10=194
+activate task manager entry 2=195
+activate task manager entry 3=196
+activate task manager entry 4=197
+activate task manager entry 5=198
+activate task manager entry 6=199
+activate task manager entry 7=200
+activate task manager entry 8=201
+activate task manager entry 9=202
+activate widget 2=285
+activate widget 38=300
+activate widget 41=304
+clear history=281
+clear-history=203
+clipboard_action=204
+cycle-panels=205
+cycleNextAction=206
+cyclePrevAction=207
+edit_clipboard=208
+manage activities=209
+move active task to left=279
+move active task to right=280
+next activity=210
+previous activity=211
+repeat_action=212
+show dashboard=213
+show-barcode=214
+show-on-mouse-pos=215
+switch to next activity=216
+switch to previous activity=217
+toggle do not disturb=218
+
+[services][org.kde.dolphin.desktop]
+_launch=253
+
+[services][org.kde.konsole.desktop]
+NewTab=270
+NewWindow=269
+_launch=271
+
+[services][org.kde.krunner.desktop]
+RunClipboard=250
+_launch=251
+
+[services][org.kde.kscreen.desktop]
+ShowOSD=268
+
+[services][org.kde.plasma-systemmonitor.desktop]
+_launch=249
+applications=248
+history=246
+overview=245
+processes=247
+
+[services][org.kde.plasma.emojier.desktop]
+_launch=254
+
+[services][org.kde.screenreader.desktop]
+toggleScreenReader=252
+
+[services][org.kde.spectacle.desktop]
+ActiveWindowScreenShot=257
+CurrentMonitorScreenShot=256
+FullScreenScreenShot=255
+OpenWithoutScreenshot=263
+RecordRegion=260
+RecordScreen=261
+RecordWindow=262
+RectangularRegionScreenShot=258
+WindowUnderCursorScreenShot=259
+_launch=264
+
+[services][org.kde.touchpadshortcuts.desktop]
+DisableTouchpad=266
+EnableTouchpad=265
+ToggleTouchpad=267
+
+[services][systemsettings.desktop]
+_launch=244
+kcm-kscreen=243
+kcm-lookandfeel=239
+kcm-powerdevilprofilesconfig=242
+kcm-screenlocker=241
+kcm-users=240

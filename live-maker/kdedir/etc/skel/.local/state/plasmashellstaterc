@@ -2,9 +2,21 @@
 SystemInstallDate=2026-05-10
 
 [KFileDialog Settings]
+<<<<<<< HEAD
 Recent Files[$e]=file:///usr/share/backgrounds/moony-art3.png
 Recent URLs[$e]=file:$HOME/Pictures/,file:///usr/share/backgrounds/
 
 [KickerRunnerManager][History]
 51ea7a09-115b-487c-a428-d7cc29adc677=termi,setti
 90eecd3d-45f5-4030-90a9-c1268d6818d8=ter
+=======
+Recent Files[$e]=file:$HOME/.config/neko2.svg
+Recent URLs[$e]=file:$HOME/Pictures/,file:///usr/share/backgrounds/,file:$HOME/.config/,file:$HOME/,file:$HOME/Documents/
+
+[KickerRunnerManager][History]
+51ea7a09-115b-487c-a428-d7cc29adc677=termi,setti
+90eecd3d-45f5-4030-90a9-c1268d6818d8=ves,gtk,kvan,kvantum,kv,gp,qt,prefer,nko,noc,wate,q,wa,npoc,pcman,foot,foo,ter
+
+[ShowDonationMessage]
+yearLastSuppressedOrDonated=2026
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

@@ -5,6 +5,7 @@
   "category_anime": "Anime",
   "category_general": "Generale",
   "category_people": "Persone",
+<<<<<<< HEAD
   "download_failed": "Download non riuscito",
   "empty": "Nessuno sfondo trovato.",
   "error": "Richiesta non riuscita",
@@ -15,6 +16,30 @@
   "purity_nsfw": "NSFW",
   "purity_sfw": "SFW",
   "purity_sketchy": "Borderline",
+=======
+  "clear_resolution": "Pulisci",
+  "download_failed": "Download non riuscito",
+  "empty": "Nessuno sfondo trovato.",
+  "error": "Richiesta non riuscita",
+  "filter_aspect_ratio": "Rapporto d'aspetto",
+  "filter_categories": "Categorie",
+  "filter_purity": "Contenuto",
+  "filter_resolution": "Risoluzione",
+  "filter_sort": "Ordina",
+  "loading": "Caricamento sfondi…",
+  "page_jump_tooltip": "Salta alla pagina",
+  "purity_nsfw": "NSFW",
+  "purity_sfw": "SFW",
+  "purity_sketchy": "Borderline",
+  "ratio_any": "Qualsiasi",
+  "ratio_portrait": "Tutto Portrait",
+  "ratio_wide": "Tutto Wide",
+  "resolution_height_placeholder": "Altezza",
+  "resolution_mode_atleast": "Almeno",
+  "resolution_mode_exact": "Esatta",
+  "resolution_mode_label": "Modalità",
+  "resolution_width_placeholder": "Larghezza",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   "search": "Cerca",
   "search_placeholder": "Cerca tag (es. natura, città di notte)",
   "settings": {
@@ -34,10 +59,22 @@
     "options": {
       "date_added": "Data di aggiunta",
       "favorites": "Preferiti",
+<<<<<<< HEAD
       "random": "Casuale",
       "relevance": "Rilevanza",
       "views": "Visualizzazioni"
     }
   },
+=======
+      "hot": "Hot",
+      "random": "Casuale",
+      "relevance": "Rilevanza",
+      "toplist": "Classifica",
+      "views": "Visualizzazioni"
+    }
+  },
+  "sort_asc": "Ascendente",
+  "sort_desc": "Discendente",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   "title": "Wallhaven"
 }

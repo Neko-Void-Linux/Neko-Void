@@ -1,6 +1,10 @@
 {
   "files": {
+<<<<<<< HEAD
     "template.toml": "5b838e0791ee65415c48ad1524f17435"
+=======
+    "template.toml": "9416718c728b8166b9816babca0d7c10"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   },
   "version": 1
 }

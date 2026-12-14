@@ -1,0 +1,24 @@
+[Desktop Entry]
+FullScreen=false
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[Recent Files]
+File1[$e]=/usr/share/sddm/themes/breeze/preview.png
+File2[$e]=$HOME/.local/share/plasma/containmentpreviews/1-51ea7a09-115b-487c-a428-d7cc29adc677.png
+File3[$e]=$HOME/.local/share/plasma/containmentpreviews/24-.png
+File4[$e]=/usr/share/sddm/themes/maya/screenshots/hi_IN.png
+File5[$e]=$HOME/Pictures/Screenshots/Screenshot_20261126_021632.png
+File6[$e]=/home/obkey/Matecito-Kvantum/kde/plasma/look-and-feel/Nordic/contents/previews/splash.png
+File7[$e]=/home/obkey/Matecito-Kvantum/kde/sddm/Nordic/preview.png
+File8[$e]=/home/obkey/Matecito-Kvantum/kde/plasma/look-and-feel/Nordic/contents/previews/fullscreenpreview.jpg
+Name1[$e]=preview.png
+Name2[$e]=1-51ea7a09-115b-487c-a428-d7cc29adc677.png
+Name3[$e]=24-.png
+Name4[$e]=hi_IN.png
+Name5[$e]=Screenshot_20261126_021632.png
+Name6[$e]=splash.png
+Name7[$e]=preview.png
+Name8[$e]=fullscreenpreview.jpg

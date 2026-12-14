@@ -1,3 +1,7 @@
 [KSplash]
 Engine=KSplashQML
+<<<<<<< HEAD
 Theme=org.kde.breezedark.desktop
+=======
+Theme=org.kde.air
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

@@ -1,4 +1,8 @@
 #!/bin/bash
+<<<<<<< HEAD
+=======
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 REPOS_PKGS="void-repo-nonfree void-repo-multilib void-repo-multilib-nonfree"
 
 # ─────────────────────────────────────────────
@@ -177,10 +181,13 @@ GPU_DRIVERS="
 	xf86-video-nouveau
 "
 
+<<<<<<< HEAD
 
 # ─────────────────────────────────────────────
 # Escritorio MATE
 # ─────────────────────────────────────────────
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 MATE_DESKTOP="
     engrampa
     firefox
@@ -189,6 +196,13 @@ MATE_DESKTOP="
     mate-tweak
     mate-polkit
     mate-terminal
+<<<<<<< HEAD
+=======
+	mate-netbook
+	mate-common
+	mate-applets
+	mate-indicator-applet
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     mpv
     pluma
     caja-wallpaper
@@ -205,7 +219,11 @@ MATE_DESKTOP="
     lightdm-gtk-greeter-settings
     libnotify
     numlockx
+<<<<<<< HEAD
     picom
+=======
+	mozo
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     nwg-look
 "
 #XFCE DESKTOP
@@ -246,6 +264,7 @@ XFCE="
     numlockx
 "
 LXQT="
+<<<<<<< HEAD
     kate
     mpv
     lxqt
@@ -255,11 +274,32 @@ LXQT="
     lightdm
     lightdm-webkit2-greeter
     lightdm-gtk-greeter-settings
+=======
+    FeatherPad
+    vlc
+    lxqt-wayland
+   	wdisplays
+    wlr-randr
+	xwayland-satellite
+	swayidle
+	swaybg
+	wlopm
+	kanshi
+	kwin
+	pavucontrol-qt
+	kvantum
+	sddm
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     gvfs-afc
     gvfs-mtp
     gvfs-smb
     udisks2
     firefox
+<<<<<<< HEAD
+=======
+    qt6-wayland-client
+	qt6-wayland
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     qt6-virtualkeyboard
     qt6-svg
     qt6-multimedia
@@ -429,7 +469,11 @@ LABWC="
 	gvfs-afc
     gvfs-mtp
     gvfs-smb
+<<<<<<< HEAD
 	wlr-randr
+=======
+	wdisplays
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	xwayland-satellite
 	swaylock
 	labwc
@@ -438,8 +482,13 @@ LABWC="
 	foot
 	kanshi
 	xdg-desktop-portal
+<<<<<<< HEAD
 	xdg-desktop-portal-wlr
 	playerctl
+=======
+	xdg-desktop-portal-gtk
+	xdg-desktop-portal-wlr
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	nwg-look
 	gtk-update-icon-cache
 	wl-clipboard
@@ -447,8 +496,11 @@ LABWC="
 	mpv
 	ristretto
 	geany
+<<<<<<< HEAD
 	grim
 	slurp
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	gtksourceview
 	json-c
 	yad
@@ -457,7 +509,10 @@ LABWC="
 	gtkmm
 	pcmanfm
     wlr-randr
+<<<<<<< HEAD
     wdisplays
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 "
 
 NIRI="
@@ -470,7 +525,10 @@ NIRI="
     wlr-randr
     wdisplays
     caja
+<<<<<<< HEAD
     wofi
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     xwayland-satellite
 	emptty
 	niri
@@ -479,9 +537,15 @@ NIRI="
 	foot
 	xdg-desktop-portal
 	xdg-desktop-portal-wlr
+<<<<<<< HEAD
 	xdg-desktop-portal-gnome
 	wl-clipboard
 	mako
+=======
+	xdg-desktop-portal-gtk
+	xdg-desktop-portal-gnome
+	wl-clipboard
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	wlsunset
 	nwg-look
 	gtk-update-icon-cache
@@ -490,8 +554,11 @@ NIRI="
 	mpv
 	ristretto
 	geany
+<<<<<<< HEAD
 	grim
 	slurp
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 	gtksourceview
 	json-c
 	yad
@@ -500,6 +567,52 @@ NIRI="
 	gtkmm
 "
 
+<<<<<<< HEAD
+=======
+SWAYFX="
+    ristretto
+    xarchiver
+    gvfs-afc
+    gvfs-mtp
+    gvfs-smb
+    wlr-randr
+    wdisplays
+    mate-polkit
+    caja
+    xwayland-satellite
+    emptty
+    swayfx
+    foot
+    xdg-desktop-portal
+    xdg-desktop-portal-gtk
+    xdg-desktop-portal-wlr
+    wl-clipboard
+    mako
+    wlsunset
+    nwg-look
+    gtk-update-icon-cache
+    wlopm
+    mpv
+    geany
+    grim
+    slurp
+    gtksourceview
+    json-c
+    yad
+    firefox
+    gtk-layer-shell
+    gtkmm
+    swaylock
+    swayidle
+    kanshi
+    wofi
+    waybar
+"
+
+# ─────────────────────────────────────────────
+# Aplicaciones de escritorio
+# ─────────────────────────────────────────────
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 # ─────────────────────────────────────────────
 # Aplicaciones de escritorio
 # ─────────────────────────────────────────────

@@ -1,7 +1,12 @@
 id = "noctalia/wallhaven"
 name = "Wallhaven"
+<<<<<<< HEAD
 version = "1.2.0"
 plugin_api = 9
+=======
+version = "1.4.1"
+plugin_api = 43
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 author = "noctalia"
 license = "MIT"
 dependencies = []

@@ -24,4 +24,9 @@ include "window-rules.kdl"
 
 
 
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 include "noctalia.kdl"

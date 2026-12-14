@@ -18,5 +18,19 @@ Output/Audio:application.name:Vivaldi={"mute":false, "volume":1.000000, "channel
 Input/Audio:application.name:Vivaldi\sinput={"volume":1.000000, "channelVolumes":[1.000000, 1.000000], "channelMap":["FL", "FR"], "mute":false}
 Input/Audio:application.id:org.PulseAudio.pavucontrol={"channelVolumes":[1.000000], "mute":false, "channelMap":["MONO"], "volume":1.000000}
 Output/Audio:application.name:speech-dispatcher-dummy={"channelVolumes":[1.000000], "volume":1.000000, "channelMap":["MONO"], "mute":false}
+<<<<<<< HEAD
 Input/Audio:application.id:org.kde.plasma-pa={"mute":false, "channelVolumes":[1.000000, 1.000000], "volume":1.000000, "channelMap":[]}
 Output/Audio:application.name:Firefox={"channelVolumes":[1.000000, 1.000000], "volume":1.000000, "channelMap":["FL", "FR"], "mute":false}
+=======
+Input/Audio:application.id:org.kde.plasma-pa={"channelVolumes":[1.000000], "volume":1.000000, "mute":false, "channelMap":["MONO"]}
+Output/Audio:application.name:Firefox={"channelVolumes":[1.000000, 1.000000], "volume":1.000000, "channelMap":["FL", "FR"], "mute":false}
+Output/Audio:application.id:kcm_soundtheme={"volume":1.000000, "mute":false, "channelVolumes":[1.000000, 1.000000]}
+Input/Audio:application.name:Noctalia\sSpectrum={"volume":1.000000, "mute":false, "channelVolumes":[1.000000, 1.000000]}
+Output/Audio:application.name:Waterfox={"volume":1.000000, "channelVolumes":[1.000000, 1.000000], "channelMap":["FL", "FR"], "mute":false}
+Output/Audio:application.name:vesktop={"channelVolumes":[1.000000, 1.000000], "volume":1.000000, "mute":false, "channelMap":["FL", "FR"]}
+Input/Audio:application.name:vesktop={"channelVolumes":[1.000000, 1.000000], "mute":false, "channelMap":["FL", "FR"], "volume":1.000000}
+Audio/Sink:node.name:android-e3b0c44_sink={"channelVolumes":[1.000000, 1.000000], "channelMap":["FL", "FR"], "volume":1.000000, "mute":false}
+Audio/Source:media.name:AudioSource_Microphone\soutput={"channelMap":["FL", "FR"], "volume":1.000000, "channelVolumes":[0.686922, 0.686922], "mute":false}
+Input/Audio:media.name:android-e3b0c44\sinput={"channelVolumes":[1.000000, 1.000000], "channelMap":["FL", "FR"], "volume":1.000000, "mute":false}
+Output/Audio:application.name:pacat={"channelVolumes":[1.000000, 1.000000], "volume":1.000000, "mute":false}
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

@@ -50,6 +50,7 @@ headerbar.default-decoration windowcontrols.end {
 }
 .background.chromium selection, .background.chromium selection:focus {
   background-color: color-mix(in srgb, var(--accent-bg-color) 30%, transparent);
+<<<<<<< HEAD
 }
 @media (prefers-color-scheme: dark) {
   .background.chromium selection, .background.chromium selection:focus {
@@ -57,11 +58,16 @@ headerbar.default-decoration windowcontrols.end {
   }
 }
 .background.chromium selection, .background.chromium selection:focus {
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   color: var(--accent-fg-color);
 }
 .background.chromium windowcontrols > button {
   background-color: color-mix(in srgb, currentColor 10%, transparent);
+<<<<<<< HEAD
   color: var(--window-fg-color);
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   min-width: 24px;
   padding: 0;
   box-shadow: none;

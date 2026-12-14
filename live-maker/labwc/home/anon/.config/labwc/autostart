@@ -4,13 +4,18 @@ fi
 
 kanshi >/dev/null 2>&1 &
 
+<<<<<<< HEAD
 # Esto es lo vital: pasarle el entorno a D-Bus
+=======
+# D-Bus
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 export XDG_CURRENT_DESKTOP=labwc
 export WAYLAND_DISPLAY=wayland-0
 dbus-update-activation-environment --all
 
 noctalia &
 
+<<<<<<< HEAD
 # Tu PipeWire (que ya se encarga de wireplumber)
 pipewire &
 
@@ -18,3 +23,12 @@ pipewire &
 /usr/libexec/xdg-desktop-portal-wlr &
 /usr/libexec/xdg-desktop-portal &
 /home/anon/.setup/rice_set &
+=======
+# PipeWire
+pipewire &
+
+# Portals
+/usr/libexec/xdg-desktop-portal-wlr &
+/usr/libexec/xdg-desktop-portal &
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

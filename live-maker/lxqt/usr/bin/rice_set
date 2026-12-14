@@ -6,9 +6,15 @@ MARKER_FILE="$HOME/.rices.set"
 runn(){
 # Aplicar configuración de apariencia personalizada para MATE
 xdg-user-dirs-update && xdg-user-dirs-update --force
+<<<<<<< HEAD
 #tar -xvzf /usr/share/rice/lxqt-config-backup.tar.gz -C ~/
 /usr/lib/Neko-Wizard/neko-store
 #/usr/share/rice/RestartApp &
+=======
+tar -xvzf /usr/share/rice/lxqt-config-backup.tar.gz -C ~/
+/usr/lib/Neko-Wizard/neko-store
+/usr/share/rice/RestartApp &
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 # Crear el archivo de marca para evitar reejecución
 touch "$MARKER_FILE"
 

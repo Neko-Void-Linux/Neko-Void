@@ -1,0 +1,7 @@
+[Common]
+OutlineCloseButton=true
+
+[Windeco]
+DrawBackgroundGradient=true
+DrawBorderOnMaximizedWindows=true
+TitleAlignment=AlignLeft

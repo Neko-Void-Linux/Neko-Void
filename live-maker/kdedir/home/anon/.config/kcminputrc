@@ -1,3 +1,10 @@
+<<<<<<< HEAD
+=======
+[Libinput][0][14373][ USB OPTICAL MOUSE]
+PointerAcceleration=0.000
+PointerAccelerationProfile=1
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [Mouse]
 X11LibInputXAccelProfileFlat=true
 cursorTheme=Bibata-Gruvbox

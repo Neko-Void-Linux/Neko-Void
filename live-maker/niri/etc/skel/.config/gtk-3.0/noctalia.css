@@ -4,6 +4,12 @@
 * stylelint-disable at-rule-no-unknown
 */
 
+<<<<<<< HEAD
+=======
+/* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
+@import url("noctalia-extensions.css");
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 @define-color accent_color #cdca75;
 @define-color accent_bg_color #cdca75;
 @define-color accent_fg_color #333200;

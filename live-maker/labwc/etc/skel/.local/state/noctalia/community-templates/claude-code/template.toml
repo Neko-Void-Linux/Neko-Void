@@ -4,4 +4,8 @@ category = "ai"
 
 [templates.claude-code]
 input_path = "claude-code.json"
+<<<<<<< HEAD
 output_path = "~/.claude/themes/noctalia.json"
+=======
+output_path_dynamic = 'printf "%s\n" "${CLAUDE_CONFIG_DIR:-$HOME/.claude}/themes/noctalia.json"'
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

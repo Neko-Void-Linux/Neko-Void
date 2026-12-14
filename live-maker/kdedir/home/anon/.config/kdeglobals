@@ -1,6 +1,10 @@
 [ColorEffects:Disabled]
 ChangeSelectionColor=
+<<<<<<< HEAD
 Color=56,56,56
+=======
+Color=31,37,34
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 ColorAmount=0
 ColorEffect=0
 ContrastAmount=0.65
@@ -11,7 +15,11 @@ IntensityEffect=2
 
 [ColorEffects:Inactive]
 ChangeSelectionColor=true
+<<<<<<< HEAD
 Color=112,111,110
+=======
+Color=39,46,42
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 ColorAmount=0.025
 ColorEffect=2
 ContrastAmount=0.1
@@ -21,6 +29,7 @@ IntensityAmount=0
 IntensityEffect=0
 
 [Colors:Button]
+<<<<<<< HEAD
 BackgroundAlternate=30,87,116
 BackgroundNormal=41,44,48
 DecorationFocus=61,174,233
@@ -150,3 +159,172 @@ activeForeground=252,252,252
 inactiveBackground=32,36,40
 inactiveBlend=161,169,177
 inactiveForeground=161,169,177
+=======
+BackgroundAlternate=34,40,37
+BackgroundNormal=48,57,52
+DecorationFocus=141,163,131
+DecorationHover=141,163,131
+ForegroundActive=141,163,131
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=194,121,121
+ForegroundNeutral=127,145,147
+ForegroundNormal=211,205,195
+ForegroundPositive=127,145,147
+ForegroundVisited=221,173,141
+
+[Colors:Complementary]
+BackgroundAlternate=34,40,37
+BackgroundNormal=30,35,32
+DecorationFocus=141,163,131
+DecorationHover=141,163,131
+ForegroundActive=141,163,131
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=194,121,121
+ForegroundNeutral=127,145,147
+ForegroundNormal=164,186,153
+ForegroundPositive=127,145,147
+ForegroundVisited=221,173,141
+
+[Colors:Header]
+BackgroundAlternate=30,35,32
+BackgroundNormal=39,46,42
+DecorationFocus=141,163,131
+DecorationHover=141,163,131
+ForegroundActive=141,163,131
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=194,121,121
+ForegroundNeutral=127,145,147
+ForegroundNormal=211,205,195
+ForegroundPositive=127,145,147
+ForegroundVisited=221,173,141
+
+[Colors:Header][Inactive]
+BackgroundAlternate=63,73,61
+BackgroundNormal=39,46,42
+DecorationFocus=141,163,131
+DecorationHover=141,163,131
+ForegroundActive=141,163,131
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=194,121,121
+ForegroundNeutral=127,145,147
+ForegroundNormal=211,205,195
+ForegroundPositive=127,145,147
+ForegroundVisited=221,173,141
+
+[Colors:Selection]
+BackgroundAlternate=34,40,37
+BackgroundNormal=141,163,131
+DecorationFocus=141,163,131
+DecorationHover=141,163,131
+ForegroundActive=30,35,32
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=79,60,58
+ForegroundNeutral=59,68,66
+ForegroundNormal=30,35,32
+ForegroundPositive=59,68,66
+ForegroundVisited=221,173,141
+
+[Colors:Tooltip]
+BackgroundAlternate=30,35,32
+BackgroundNormal=39,46,42
+DecorationFocus=141,163,131
+DecorationHover=141,163,131
+ForegroundActive=141,163,131
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=194,121,121
+ForegroundNeutral=127,145,147
+ForegroundNormal=211,205,195
+ForegroundPositive=127,145,147
+ForegroundVisited=221,173,141
+
+[Colors:View]
+BackgroundAlternate=39,46,42
+BackgroundNormal=30,35,32
+DecorationFocus=164,186,153
+DecorationHover=30,35,32
+ForegroundActive=141,163,131
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=194,121,121
+ForegroundNeutral=127,145,147
+ForegroundNormal=211,205,195
+ForegroundPositive=127,145,147
+ForegroundVisited=221,173,141
+
+[Colors:Window]
+BackgroundAlternate=63,73,61
+BackgroundNormal=39,46,42
+DecorationFocus=141,163,131
+DecorationHover=141,163,131
+ForegroundActive=141,163,131
+ForegroundInactive=157,164,154
+ForegroundLink=203,155,124
+ForegroundNegative=194,121,121
+ForegroundNeutral=127,145,147
+ForegroundNormal=211,205,195
+ForegroundPositive=127,145,147
+ForegroundVisited=221,173,141
+
+[General]
+ColorScheme=Matecito
+ColorSchemeHash=5ac1dca5c68faad2a25e0866934cd07935afd131
+Name=noctalia
+XftAntialias=true
+XftHintStyle=hintnone
+XftSubPixel=vrgb
+fixed=CozetteVector,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
+font=CozetteVector,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
+menuFont=CozetteVector,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
+smallestReadableFont=CozetteVectorBold,8,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
+toolBarFont=CozetteVector,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
+
+[Icons]
+Theme=Papirus-Dark
+
+[KDE]
+LookAndFeelPackage=org.kde.air
+contrast=4
+frameContrast=0.2
+widgetStyle=kvantum-dark
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=false
+Decoration position=2
+Show Full Path=false
+Show Inline Previews=true
+Show Preview=false
+Show Speedbar=true
+Show hidden files=true
+Sort by=Name
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=false
+Speedbar Width=140
+View Style=DetailTree
+
+[KScreen]
+XwaylandClientsScale=false
+
+[KShortcutsDialog Settings]
+Dialog Size=600,480
+
+[Sounds]
+Theme=freedesktop
+
+[WM]
+activeBackground=63,73,61
+activeBlend=164,186,153
+activeFont=CozetteVector,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium,0,0
+activeForeground=164,186,153
+inactiveBackground=30,35,32
+inactiveBlend=157,164,154
+inactiveForeground=157,164,154
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

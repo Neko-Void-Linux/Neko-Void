@@ -1,0 +1,5 @@
+[DoNotDisturb]
+NotificationSoundsMuted=true
+
+[Notifications]
+PopupPosition=TopRight

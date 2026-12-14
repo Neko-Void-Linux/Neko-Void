@@ -6,7 +6,11 @@ GRUB_DEFAULT=0
 #GRUB_HIDDEN_TIMEOUT_QUIET=false
 GRUB_TIMEOUT=5
 GRUB_DISTRIBUTOR="Neko Void"
+<<<<<<< HEAD
 GRUB_CMDLINE_LINUX_DEFAULT="loglevel=4 i915.enable_guc=3 i915.fastboot=1 i915.enable_fbc=1 amdgpu.dc=1 amdgpu.ppfeaturemask=0xffffffff amdgpu.freesync_video=1"
+=======
+GRUB_CMDLINE_LINUX_DEFAULT="loglevel=4"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 # Uncomment to use basic console
 #GRUB_TERMINAL_INPUT="console"
 # Uncomment to disable graphical terminal
@@ -15,8 +19,16 @@ GRUB_BACKGROUND=/usr/share/rice/splash.png
 #GRUB_GFXMODE=1920x1080x32
 #GRUB_DISABLE_LINUX_UUID=true
 #GRUB_DISABLE_RECOVERY=true
+<<<<<<< HEAD
 GRUB_DISABLE_OS_PROBER=false
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 # Uncomment and set to the desired menu colors.  Used by normal and wallpaper
 # modes only.  Entries specified as foreground/background.
 #GRUB_COLOR_NORMAL="light-blue/black"
 #GRUB_COLOR_HIGHLIGHT="light-cyan/blue"
+<<<<<<< HEAD
+=======
+
+GRUB_DISABLE_OS_PROBER=false
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

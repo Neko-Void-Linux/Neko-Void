@@ -163,7 +163,11 @@ build_iso() {
             pkg_var="PACKAGES_LXQT"
             includedir="./lxqt"
             kernel_kver="$KERNEL_DEFAULT"
+<<<<<<< HEAD
             dm_service="lightdm"
+=======
+            dm_service="sddm tlp-pd"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
             iso_name="nekovoid-lxqt-$VERSION.iso"
             arch="x86_64"
             ;;

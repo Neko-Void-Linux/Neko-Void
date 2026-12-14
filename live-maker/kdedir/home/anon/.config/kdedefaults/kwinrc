@@ -1,4 +1,8 @@
 [org.kde.kdecoration2]
 NoPlugin=false
+<<<<<<< HEAD
 library=org.kde.breeze
+=======
+library=org.kde.oxygen
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 theme=Breeze

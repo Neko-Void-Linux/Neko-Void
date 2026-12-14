@@ -21,6 +21,10 @@ window-rule {
     // - host Firefox (app-id is "firefox")
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
     match app-id="pavucontrol"
+<<<<<<< HEAD
+=======
+    match app-id="galculator"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     open-floating true
 }
 

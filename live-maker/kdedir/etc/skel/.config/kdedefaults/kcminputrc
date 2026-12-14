@@ -1,2 +1,6 @@
 [Mouse]
+<<<<<<< HEAD
 cursorTheme=breeze_cursors
+=======
+cursorTheme=Oxygen_White
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

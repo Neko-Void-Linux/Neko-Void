@@ -1,13 +1,22 @@
 --!nonstrict
 -- GPU Screen Recorder - control-center quick tile.
 --
+<<<<<<< HEAD
 -- This tile holds no recording logic of its own. It mirrors the recorder widget
+=======
+-- This tile holds no recording logic of its own. It mirrors the recorder service
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 -- through the plugin's shared state:
 --   reads  noctalia.state "status"  -> { state = ..., available = ... }
 --   writes noctalia.state "command" -> "toggle" / "replay-toggle"
 --
+<<<<<<< HEAD
 -- The recorder widget must be placed on a bar - it owns the recording process
 -- and reacts to the command channel.
+=======
+-- The headless service owns the recording process and reacts to the command
+-- channel, including when no recorder widget is placed on a bar.
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 local recording = false
 local replaying = false

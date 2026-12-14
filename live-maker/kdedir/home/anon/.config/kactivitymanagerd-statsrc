@@ -1,0 +1,11 @@
+[Favorites-org.kde.plasma.kicker.favorites.instance-33-90eecd3d-45f5-4030-90a9-c1268d6818d8]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover
+
+[Favorites-org.kde.plasma.kicker.favorites.instance-33-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-90eecd3d-45f5-4030-90a9-c1268d6818d8]
+ordering=preferred://browser,applications:systemsettings.desktop,applications:org.kde.dolphin.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,applications:systemsettings.desktop,applications:org.kde.dolphin.desktop

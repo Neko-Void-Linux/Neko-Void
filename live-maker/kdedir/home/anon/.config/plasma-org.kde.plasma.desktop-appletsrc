@@ -5,6 +5,12 @@ RightButton;NoModifier=org.kde.contextmenu
 RightButton;NoModifier=org.kde.contextmenu
 
 [Containments][1]
+<<<<<<< HEAD
+=======
+ItemGeometries-1280x1024=
+ItemGeometries-1280x720=
+ItemGeometries-1904x1071=
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 ItemGeometries-1920x1080=
 ItemGeometriesHorizontal=
 activityId=90eecd3d-45f5-4030-90a9-c1268d6818d8
@@ -20,6 +26,10 @@ DialogHeight=1006
 DialogWidth=1920
 
 [Containments][1][Wallpaper][org.kde.image][General]
+<<<<<<< HEAD
+=======
+DynamicMode=2
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 Image=file:///usr/share/backgrounds/moony-art3.png
 SlidePaths=/usr/share/wallpapers/
 
@@ -32,6 +42,7 @@ location=4
 plugin=org.kde.panel
 wallpaperplugin=org.kde.image
 
+<<<<<<< HEAD
 [Containments][2][Applets][19]
 immutability=1
 plugin=org.kde.plasma.digitalclock
@@ -43,10 +54,13 @@ popupWidth=560
 [Containments][2][Applets][19][Configuration][Appearance]
 fontWeight=400
 
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [Containments][2][Applets][20]
 immutability=1
 plugin=org.kde.plasma.showdesktop
 
+<<<<<<< HEAD
 [Containments][2][Applets][3]
 immutability=1
 plugin=org.kde.plasma.kickoff
@@ -61,17 +75,88 @@ DialogWidth=810
 
 [Containments][2][Applets][3][Configuration][General]
 favoritesPortedToKAstats=true
+=======
+[Containments][2][Applets][36]
+immutability=1
+plugin=org.kde.plasma.kickoff
+
+[Containments][2][Applets][36][Configuration]
+popupHeight=548
+popupWidth=610
+
+[Containments][2][Applets][36][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][2][Applets][36][Configuration][General]
+favoritesPortedToKAstats=true
+icon=/usr/share/rice/neko2.svg
+systemFavorites=suspend\\,hibernate\\,reboot\\,shutdown
+
+[Containments][2][Applets][38]
+immutability=1
+plugin=org.kde.plasma.icontasks
+
+[Containments][2][Applets][38][Configuration]
+popupHeight=26
+popupWidth=123
+
+[Containments][2][Applets][38][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][2][Applets][38][Configuration][General]
+groupedTaskVisualization=2
+indicateAudioStreams=false
+interactiveMute=false
+launchers=applications:systemsettings.desktop,applications:org.kde.dolphin.desktop
+middleClickAction=None
+showOnlyCurrentActivity=false
+showOnlyCurrentDesktop=false
+showToolTips=false
+sortingStrategy=2
+taskMaxWidth=Narrow
+wheelEnabled=AdjustVolume
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [Containments][2][Applets][4]
 immutability=1
 plugin=org.kde.plasma.pager
 
+<<<<<<< HEAD
 [Containments][2][Applets][5]
 immutability=1
 plugin=org.kde.plasma.icontasks
 
 [Containments][2][Applets][5][Configuration][General]
 launchers=applications:systemsettings.desktop,applications:org.kde.dolphin.desktop
+=======
+[Containments][2][Applets][4][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][2][Applets][4][Configuration][General]
+displayedText=Number
+showWindowOutlines=false
+
+[Containments][2][Applets][41]
+immutability=1
+plugin=org.kde.plasma.digitalclock
+
+[Containments][2][Applets][41][Configuration]
+popupHeight=451
+popupWidth=455
+
+[Containments][2][Applets][41][Configuration][Appearance]
+fontFamily=CozetteVector
+fontStyleName=Medium
+fontWeight=500
+showSeconds=Never
+
+[Containments][2][Applets][41][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [Containments][2][Applets][6]
 immutability=1
@@ -81,11 +166,19 @@ plugin=org.kde.plasma.marginsseparator
 activityId=
 formfactor=0
 immutability=1
+<<<<<<< HEAD
 lastScreen=-1
 location=0
 plugin=org.kde.plasma.systemtray
 popupHeight=432
 popupWidth=432
+=======
+lastScreen=0
+location=0
+plugin=org.kde.plasma.systemtray
+popupHeight=452
+popupWidth=452
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 wallpaperplugin=org.kde.image
 
 [Containments][2][Applets][7][Applets][10]
@@ -126,15 +219,38 @@ plugin=org.kde.plasma.volume
 
 [Containments][2][Applets][7][Applets][18][Configuration][General]
 migrated=true
+<<<<<<< HEAD
 
 [Containments][2][Applets][7][Applets][21]
 immutability=1
 plugin=org.kde.plasma.brightness
+=======
+showVirtualDevices=true
+
+[Containments][2][Applets][7][Applets][21]
+immutability=1
+plugin=org.kde.plasma.dwellclicker
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [Containments][2][Applets][7][Applets][22]
 immutability=1
 plugin=org.kde.plasma.battery
 
+<<<<<<< HEAD
+=======
+[Containments][2][Applets][7][Applets][31]
+immutability=1
+plugin=org.kde.plasma.bluetooth
+
+[Containments][2][Applets][7][Applets][32]
+immutability=1
+plugin=org.kde.plasma.brightness
+
+[Containments][2][Applets][7][Applets][42]
+immutability=1
+plugin=org.kde.plasma.mediacontroller
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [Containments][2][Applets][7][Applets][8]
 immutability=1
 plugin=org.kde.kscreen
@@ -143,6 +259,7 @@ plugin=org.kde.kscreen
 immutability=1
 plugin=org.kde.plasma.cameraindicator
 
+<<<<<<< HEAD
 [Containments][2][Applets][7][General]
 extraItems=org.kde.kscreen,org.kde.plasma.cameraindicator,org.kde.plasma.notifications,org.kde.plasma.clipboard,org.kde.plasma.bluetooth,org.kde.plasma.devicenotifier,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.mediacontroller,org.kde.plasma.weather,org.kde.plasma.manage-inputmethod,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume
 knownItems=org.kde.kscreen,org.kde.plasma.cameraindicator,org.kde.plasma.notifications,org.kde.plasma.clipboard,org.kde.plasma.bluetooth,org.kde.plasma.devicenotifier,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.mediacontroller,org.kde.plasma.weather,org.kde.plasma.manage-inputmethod,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume
@@ -153,3 +270,34 @@ AppletOrder=3;4;5;6;7;19;20
 [ScreenMapping]
 itemsOnDisabledScreens=
 screenMapping=desktop:/steam.desktop,0,90eecd3d-45f5-4030-90a9-c1268d6818d8,desktop:/vivaldi-ibblmnobmgdmpoeblocemifbpglakpoi-Default.desktop,0,90eecd3d-45f5-4030-90a9-c1268d6818d8
+=======
+[Containments][2][Applets][7][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][2][Applets][7][General]
+extraItems=org.kde.kscreen,org.kde.plasma.cameraindicator,org.kde.plasma.notifications,org.kde.plasma.clipboard,org.kde.plasma.bluetooth,org.kde.plasma.devicenotifier,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.mediacontroller,org.kde.plasma.weather,org.kde.plasma.manage-inputmethod,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout
+hiddenItems=org.kde.plasma.keyboardindicator
+knownItems=org.kde.kscreen,org.kde.plasma.cameraindicator,org.kde.plasma.notifications,org.kde.plasma.clipboard,org.kde.plasma.bluetooth,org.kde.plasma.devicenotifier,org.kde.plasma.brightness,org.kde.plasma.battery,org.kde.plasma.keyboardindicator,org.kde.plasma.mediacontroller,org.kde.plasma.weather,org.kde.plasma.manage-inputmethod,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume,org.kde.plasma.dwellclicker
+
+[Containments][2][General]
+AppletOrder=36;4;38;6;7;41;20
+
+[Containments][2][Shortcuts]
+global=
+
+[Containments][42]
+ItemGeometries-1920x1080=
+ItemGeometriesHorizontal=
+activityId=90eecd3d-45f5-4030-90a9-c1268d6818d8
+formfactor=0
+immutability=1
+lastScreen=1
+location=0
+plugin=org.kde.plasma.folder
+wallpaperplugin=org.kde.image
+
+[ScreenMapping]
+itemsOnDisabledScreens=
+screenMapping=desktop:/vivaldi-ibblmnobmgdmpoeblocemifbpglakpoi-Default.desktop,0,90eecd3d-45f5-4030-90a9-c1268d6818d8,desktop:/steam.desktop,0,90eecd3d-45f5-4030-90a9-c1268d6818d8
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

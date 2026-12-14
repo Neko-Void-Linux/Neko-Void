@@ -18,6 +18,11 @@ local TILE_BORDER_SELECTED = 3
 local TILE_LABEL_GAP = 4
 local TILE_LABEL_FONT = 11
 
+<<<<<<< HEAD
+=======
+local closeButton = true
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 local query = ""
 local page = 1
 local totalPages = 1
@@ -40,6 +45,11 @@ local resolutionWidth = ""
 local resolutionHeight = ""
 local aspectRatioIndex = 0
 local clearCounter = 0
+<<<<<<< HEAD
+=======
+local pageInputCounter = 0
+local pageEditing = false
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 local thumbPaths = {} -- id -> cache file path
 local thumbPending = {} -- id -> true while downloading
@@ -499,22 +509,38 @@ fetchWallpapers = function()
     `sorting={sortValue()}`,
     `order={sortOrder}`,
   }
+<<<<<<< HEAD
   
+=======
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   local trimmed = noctalia.string.trim(query)
   if trimmed ~= "" then
     table.insert(params, `q={noctalia.string.urlEncode(trimmed)}`)
   end
+<<<<<<< HEAD
   
+=======
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   local resolutionParamName, resolutionValue = buildResolutionParam()
   if resolutionParamName ~= nil and resolutionValue ~= nil then
     table.insert(params, `{resolutionParamName}={resolutionValue}`)
   end
+<<<<<<< HEAD
   
+=======
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   local aspectRatio = aspectRatioParamValue()
   if aspectRatio ~= nil then
     table.insert(params, `ratios={aspectRatio}`)
   end
+<<<<<<< HEAD
   
+=======
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   local url = API_BASE .. "/search?" .. table.concat(params, "&")
 
   noctalia.http({ url = url, headers = httpHeaders() }, function(res)
@@ -537,10 +563,17 @@ fetchWallpapers = function()
     local filteredWallpapers = {}
     local options = aspectRatioOptions()
     local selectedRatio = options[aspectRatioIndex + 1] or ""
+<<<<<<< HEAD
     
     for _, wallpaper in ipairs(data) do
       local include = true
       
+=======
+
+    for _, wallpaper in ipairs(data) do
+      local include = true
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       -- Client-side aspect ratio check since API's ratio filter is often inaccurate
       if selectedRatio ~= "" then
         local res = wallpaper.resolution
@@ -551,7 +584,11 @@ fetchWallpapers = function()
             local ratio = w / h
             local isWide = ratio > 1
             local isPortrait = ratio < 1
+<<<<<<< HEAD
             
+=======
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
             if selectedRatio == "wide" and not isWide then
               include = false
             elseif selectedRatio == "portrait" and not isPortrait then
@@ -568,7 +605,11 @@ fetchWallpapers = function()
           end
         end
       end
+<<<<<<< HEAD
       
+=======
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       if include then
         table.insert(filteredWallpapers, wallpaper)
       end
@@ -605,7 +646,11 @@ local function tileBorder(wallpaper, selected)
   if purity == "sketchy" then
     return "tertiary", TILE_BORDER_RATED
   end
+<<<<<<< HEAD
   return "outline", TILE_BORDER_SFW
+=======
+  return "outline_variant", TILE_BORDER_SFW
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 end
 
 local function wallpaperPreview(wallpaper, frameWidth, frameHeight, borderColor, borderWidth)
@@ -629,7 +674,11 @@ local function wallpaperPreview(wallpaper, frameWidth, frameHeight, borderColor,
   return ui.box({
     width = frameWidth,
     height = frameHeight,
+<<<<<<< HEAD
     fill = "surface_variant",
+=======
+    fill = "surface_container",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     radius = TILE_FRAME_RADIUS,
     border = borderColor,
     borderWidth = borderWidth,
@@ -686,12 +735,26 @@ end
 
 render = function()
   normalizePurityFilters()
+<<<<<<< HEAD
   local pageLabel = if applying then tr("applying") else `Page {page} / {totalPages}`
   panel.render(ui.column({ flexGrow = 1, gap = 12, align = "stretch" }, {
     ui.row({ align = "center", justify = "space_between", gap = 8 }, {
       ui.label({ text = tr("title"), fontSize = 16, fontWeight = "bold", color = "on_surface", flexGrow = 1 }),
       ui.button({ glyph = "close", onClick = "onCloseClicked" }),
     }),
+=======
+  local pageLabel = if applying then tr("applying") else `Page {page}`
+
+  local headerContent = {
+    ui.label({ text = tr("title"), fontSize = 16, fontWeight = "bold", color = "on_surface", flexGrow = 1 }),
+  }
+  if closeButton then
+    table.insert(headerContent, ui.button({ glyph = "close", onClick = "onCloseClicked" }))
+  end
+
+  panel.render(ui.column({ flexGrow = 1, gap = 12, align = "stretch" }, {
+    ui.row({ align = "center", justify = "space_between", gap = 8 }, headerContent),
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
     ui.row({ gap = 8, align = "center" }, {
       ui.input({
@@ -720,7 +783,28 @@ render = function()
           onClick = "onPrevPage",
           enabled = not loading and page > 1,
         }),
+<<<<<<< HEAD
         ui.label({ text = pageLabel, color = "on_surface_variant" }),
+=======
+        (if pageEditing then
+          ui.input({
+            key = `page_jump_{pageInputCounter}`,
+            placeholder = tostring(page),
+            width = 72,
+            focus = true,
+            onSubmit = "onPageEditSubmit",
+          })
+        else
+          ui.button({
+            key = "page_label",
+            text = pageLabel,
+            variant = "ghost",
+            tooltip = tr("page_jump_tooltip"),
+            onClick = "onPageLabelClicked",
+            enabled = not loading and not applying,
+          })),
+        ui.label({ text = if applying then "" else `/ {totalPages}`, color = "on_surface_variant" }),
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         ui.button({
           key = "next_page",
           glyph = "chevron-right",
@@ -734,6 +818,10 @@ render = function()
 end
 
 function onOpen(_context)
+<<<<<<< HEAD
+=======
+  closeButton = noctalia.getSetting("shell.show_close_buttons") ~= false
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   normalizePurityFilters()
   fetchWallpapers()
 end
@@ -877,6 +965,34 @@ function onNextPage()
   end
 end
 
+<<<<<<< HEAD
+=======
+function onPageLabelClicked()
+  pageEditing = true
+  pageInputCounter += 1
+  render()
+end
+
+function onPageEditSubmit(value)
+  pageEditing = false
+  pageInputCounter += 1
+  if not loading then
+    local target = parsePositiveInt(noctalia.string.trim(value))
+    if target ~= nil then
+      if target > totalPages then
+        target = totalPages
+      end
+      if target ~= page then
+        page = target
+        fetchWallpapers()
+        return
+      end
+    end
+  end
+  render()
+end
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 function onCloseClicked()
   panel.close()
 end

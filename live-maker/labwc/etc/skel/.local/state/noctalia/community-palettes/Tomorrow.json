@@ -50,14 +50,23 @@
 		"mOnPrimary": "#ffffff",
 		"mSecondary": "#8959a8",
 		"mOnSecondary": "#ffffff",
+<<<<<<< HEAD
 		"mTertiary": "#f5871f",
+=======
+		"mTertiary": "#E5740B",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 		"mOnTertiary": "#ffffff",
 		"mError": "#c82829",
 		"mOnError": "#ffffff",
 		"mSurface": "#ffffff",
 		"mOnSurface": "#4d4d4c",
+<<<<<<< HEAD
 		"mSurfaceVariant": "#e0e0e0",
 		"mOnSurfaceVariant": "#8e908c",
+=======
+		"mSurfaceVariant": "#E8E8E8",
+		"mOnSurfaceVariant": "#7A7D78",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 		"mOutline": "#d6d6d6",
 		"mShadow": "#ffffff",
 		"mHover": "#3e999f",
@@ -91,4 +100,8 @@
 			}
 		}
 	}
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

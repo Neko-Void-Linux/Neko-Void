@@ -3,7 +3,11 @@
     "discord-material.css": "618f77bf0a924876a8ffeef5dcfcf370",
     "discord-midnight.css": "4864a34adb86d934b0fc939c0204c635",
     "discord-system24.css": "5f24e4c7fe6215ed5a381565db51c91d",
+<<<<<<< HEAD
     "template.toml": "de1967796ec319cc21b926edf4869f0c"
+=======
+    "template.toml": "b7fcfda472b57734eb8259fa80bf2fd2"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   },
   "version": 1
 }

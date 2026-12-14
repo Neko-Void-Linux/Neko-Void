@@ -14,6 +14,21 @@ output_path = "$XDG_CONFIG_HOME/vesktop/themes/noctalia-material.theme.css"
 input_path = "discord-system24.css"
 output_path = "$XDG_CONFIG_HOME/vesktop/themes/discord-system24.css"
 
+<<<<<<< HEAD
+=======
+[templates.discord_midnight_vesktop_flatpak]
+input_path = "discord-midnight.css"
+output_path = "~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/noctalia.theme.css"
+
+[templates.discord_material_vesktop_flatpak]
+input_path = "discord-material.css"
+output_path = "~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/noctalia-material.theme.css"
+
+[templates.discord_system24_vesktop_flatpak]
+input_path = "discord-system24.css"
+output_path = "~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/discord-system24.css"
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [templates.discord_midnight_webcord]
 input_path = "discord-midnight.css"
 output_path = "$XDG_CONFIG_HOME/webcord/themes/noctalia.theme.css"

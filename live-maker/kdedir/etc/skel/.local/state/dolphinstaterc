@@ -1,9 +1,32 @@
+<<<<<<< HEAD
 [State]
+=======
+[CreateDialog]
+LastMimeType=application/x-xz-compressed-tar
+
+[FilterBar]
+caseSensitive=false
+filterMode=1
+
+[Open-with settings]
+History=org.kde.krita
+LastChoice=org.kde.krita
+
+[State]
+1280x1024 screen: Height=825
+1280x1024 screen: Width=742
+1904x1071 screen: Height=1011
+1904x1071 screen: Width=948
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 1920x1080 screen: Height=1006
 1920x1080 screen: Width=1920
 1920x1080 screen: Window-Maximized=true
 1920x1080 screen: XPosition=0
 1920x1080 screen: YPosition=28
 RestorePositionForNextInstance=false
+<<<<<<< HEAD
 State=AAAA/wAAAAD9AAAAAwAAAAAAAACaAAADvvwCAAAAAvsAAAAWAGYAbwBsAGQAZQByAHMARABvAGMAawAAAAAA/////wAAAAAA////+wAAABQAcABsAGEAYwBlAHMARABvAGMAawEAAAAwAAADvgAAAFMA////AAAAAQAAAAAAAAAA/AIAAAAB+wAAABAAaQBuAGYAbwBEAG8AYwBrAAAAAAD/////AAAAAAD///8AAAADAAAAAAAAAAD8AQAAAAH7AAAAGAB0AGUAcgBtAGkAbgBhAGwARABvAGMAawAAAAAA/////wAAAAAA////AAAG5QAAA74AAAAEAAAABAAAAAgAAAAI/AAAAAEAAAACAAAAAQAAABYAbQBhAGkAbgBUAG8AbwBsAEIAYQByAQAAAAD/////AAAAAAAAAAA=
+=======
+State=AAAA/wAAAAD9AAAAAwAAAAAAAACbAAADyfwCAAAAAvsAAAAWAGYAbwBsAGQAZQByAHMARABvAGMAawAAAAAA/////wAAAAAA////+wAAABQAcABsAGEAYwBlAHMARABvAGMAawEAAAAqAAADyQAAAFMA////AAAAAQAAAAAAAAAA/AIAAAAB+wAAABAAaQBuAGYAbwBEAG8AYwBrAAAAAAD/////AAAAAAD///8AAAADAAAAAAAAAAD8AQAAAAH7AAAAGAB0AGUAcgBtAGkAbgBhAGwARABvAGMAawAAAAAA/////wAAAAAA////AAADFQAAA8kAAAAEAAAABAAAAAgAAAAI/AAAAAEAAAACAAAAAQAAABYAbQBhAGkAbgBUAG8AbwBsAEIAYQByAQAAAAD/////AAAAAAAAAAA=
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 eDP=eDP

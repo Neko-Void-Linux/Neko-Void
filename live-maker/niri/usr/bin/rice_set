@@ -4,6 +4,7 @@
 MARKER_FILE="$HOME/.rices.set"
 
 runn(){
+<<<<<<< HEAD
 gsettings set org.gnome.desktop.interface icon-theme "Tela-dracula-dark"
 gsettings set org.gnome.desktop.interface gtk-theme "Matecito-Dark"
 # Cambiar el tema del cursor para aplicaciones GTK
@@ -15,6 +16,13 @@ xdg-user-dirs-update && xdg-user-dirs-update --force
 
 /usr/lib/Neko-Wizard/neko-store
 /usr/bin/keyboardniri
+=======
+xdg-user-dirs-update && xdg-user-dirs-update --force
+foot sh -c "bash /usr/bin/nir-k"
+/usr/lib/Neko-Wizard/neko-store
+/usr/bin/niri-settings
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 # Crear el archivo de marca para evitar reejecución
 touch "$MARKER_FILE"
 

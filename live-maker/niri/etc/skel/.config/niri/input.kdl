@@ -2,6 +2,7 @@
 // Find the full list of options on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Input
 input {
+<<<<<<< HEAD
     //keyboard {
     //    xkb {
      //       layout "latam"
@@ -9,6 +10,15 @@ input {
 
         // Enable numlock on startup, omitting this setting disables it.
  //   }
+=======
+    keyboard {
+        xkb {
+            layout "es"
+        }
+
+        // Enable numlock on startup, omitting this setting disables it.
+    }
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
     // Next sections include libinput settings.
     // Omitting settings disables them, or leaves them at their default values.

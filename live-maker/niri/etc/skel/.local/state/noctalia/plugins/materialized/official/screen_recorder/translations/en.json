@@ -3,6 +3,10 @@
     "launch-failed": "Could not launch gpu-screen-recorder",
     "no-monitor": "Could not detect focused monitor",
     "portal-not-running": "xdg-desktop-portal is not running",
+<<<<<<< HEAD
+=======
+    "region-picker-missing": "Install slurp to capture a region",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "recording-failed": "Recording failed",
     "recording-saved": "Recording saved",
     "recording-stopped-early": "gpu-screen-recorder exited without saving. Check the Noctalia log for details.",
@@ -28,6 +32,10 @@
       "label": "Audio Source",
       "options": {
         "both": "Output + Microphone",
+<<<<<<< HEAD
+=======
+        "custom": "Custom",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         "default_input": "Microphone",
         "default_output": "System Output",
         "none": "No Audio"
@@ -43,6 +51,13 @@
     "copy_to_clipboard": {
       "label": "Copy Path to Clipboard"
     },
+<<<<<<< HEAD
+=======
+    "custom_audio_sources": {
+      "description": "Comma-separated gpu-screen-recorder audio sources.",
+      "label": "Custom Audio Sources"
+    },
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "directory": {
       "description": "Defaults to ~/Videos/Recordings when empty",
       "label": "Output Directory"
@@ -54,6 +69,16 @@
     "frame_rate": {
       "label": "Frame Rate"
     },
+<<<<<<< HEAD
+=======
+    "frame_rate_mode": {
+      "label": "Frame Rate Mode",
+      "options": {
+        "cfr": "Constant (CFR)",
+        "vfr": "Variable (VFR)"
+      }
+    },
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "glyph_idle": {
       "label": "Glyph: Idle"
     },
@@ -74,6 +99,13 @@
     "hide_inactive": {
       "label": "Hide Widget When Idle"
     },
+<<<<<<< HEAD
+=======
+    "post_save_script": {
+      "description": "Script to run after a recording or replay is saved.",
+      "label": "Post-save Script"
+    },
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "quality": {
       "label": "Quality",
       "options": {
@@ -110,6 +142,21 @@
     "show_cursor": {
       "label": "Show Cursor"
     },
+<<<<<<< HEAD
+=======
+    "video_bitrate": {
+      "description": "Positive integer bitrate in kbps used for CBR mode",
+      "label": "Video Bitrate (kbps)"
+    },
+    "video_bitrate_mode": {
+      "label": "Bitrate Mode",
+      "options": {
+        "cbr": "Constant Bitrate (CBR)",
+        "qp": "Constant Quality (QP)",
+        "vbr": "Variable Bitrate (VBR)"
+      }
+    },
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "video_codec": {
       "label": "Video Codec",
       "options": {
@@ -120,16 +167,46 @@
         "vp9": "VP9"
       }
     },
+<<<<<<< HEAD
+=======
+    "video_encoder": {
+      "description": "CPU encoding only supports H264, GPU is hardware-accelerated",
+      "label": "Video Encoder",
+      "options": {
+        "cpu": "CPU",
+        "gpu": "GPU"
+      }
+    },
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "video_qp": {
       "description": "Lower values produce higher quality and larger files",
       "label": "Video Quality (QP)"
     },
+<<<<<<< HEAD
     "video_source": {
       "description": "GPU Screen Recorder capture mode; Focused records Noctalia's focused monitor",
       "label": "Video Source",
       "options": {
         "focused": "Focused",
         "portal": "Portal"
+=======
+    "video_quality": {
+      "label": "Video Quality",
+      "options": {
+        "high": "High",
+        "medium": "Medium",
+        "ultra": "Ultra",
+        "very_high": "Very High"
+      }
+    },
+    "video_source": {
+      "description": "Capture mode: Focused records Noctalia's focused monitor, Region asks you to drag an area first",
+      "label": "Video Source",
+      "options": {
+        "focused": "Focused",
+        "portal": "Portal",
+        "region": "Region"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       }
     }
   },

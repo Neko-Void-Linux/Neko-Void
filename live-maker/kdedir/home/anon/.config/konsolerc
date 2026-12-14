@@ -1,5 +1,16 @@
 [General]
 ConfigVersion=1
 
+<<<<<<< HEAD
+=======
+[KonsoleWindow]
+AllowMenuAccelerators=true
+EnableSecuritySensitiveDBusAPI=true
+FocusFollowsMouse=true
+ListenForZModemTerminalCodes=true
+ShowWindowTitleOnTitleBar=true
+UseSingleInstance=true
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [UiSettings]
 ColorScheme=

@@ -1,22 +1,50 @@
+<<<<<<< HEAD
 config_version = 13
+=======
+config_version = 16
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [audio]
 enable_overdrive = true
 enable_sounds = true
 
+<<<<<<< HEAD
+=======
+[backdrop]
+enabled = true
+tint_intensity = 0.099999997764825821
+
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [bar]
 order = [ "default" ]
 
     [bar.default]
+<<<<<<< HEAD
     border_width = 2.0
     capsule_radius = 0
     center = []
+=======
+    border = "primary"
+    border_width = 1.5
+    capsule_border = "primary"
+    capsule_border_width = 0.5
+    capsule_fill = "primary"
+    capsule_opacity = 0.19999999552965164
+    capsule_padding = 4.0
+    capsule_radius = 2
+    capsule_thickness = 0.45999999344348907
+    center = []
+    concave_edge_corners = false
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     contact_shadow = true
     end = [
         "media",
         "tray",
         "notifications",
+<<<<<<< HEAD
         "Updater",
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         "clipboard",
         "recorder",
         "network",
@@ -28,6 +56,7 @@ order = [ "default" ]
         "control-center",
         "session"
     ]
+<<<<<<< HEAD
     font_scale = 1.0999999828636646
     margin_ends = 0
     padding = 16
@@ -39,6 +68,23 @@ order = [ "default" ]
 [control_center]
 sidebar_section = "none"
 width = 650
+=======
+    font_scale = 1.0499999839812517
+    margin_ends = 0
+    padding = 24
+    position = "bottom"
+    radius = 0
+    scale = 1.0500000081956387
+    start = [ "launcher", "wallpaper", "workspaces", "taskbar" ]
+    thickness = 42
+    widget_spacing = 4
+
+[control_center]
+show_session_button = false
+sidebar = "full"
+sidebar_section = "full"
+width = 800
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [desktop_widgets]
 schema_version = 2
@@ -52,17 +98,35 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
+<<<<<<< HEAD
 background_opacity = 0.99999997764825821
 icon_size = 42
 radius = 0
+=======
+background_opacity = 0.74999998323619366
+border = "primary"
+border_width = 1.5
+concave_edge_corners = false
+icon_size = 32
+launcher_position = "start"
+margin_edge = 10
+radius = 8
+reserve_space = false
+shadow = false
+show_dots = true
+smart_auto_hide = true
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [hot_corners]
 delay_ms = 500
 enabled = true
 
+<<<<<<< HEAD
     [hot_corners.top_left]
     action = "launcher"
 
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [keybinds]
 validate = [ "Return", "KP_Enter" ]
 
@@ -70,6 +134,11 @@ validate = [ "Return", "KP_Enter" ]
 enabled = false
 schema_version = 2
 widget_order = [
+<<<<<<< HEAD
+=======
+    "lockscreen-login-box@X11-1",
+    "lockscreen-login-box@winit",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     "lockscreen-login-box@WL-1",
     "lockscreen-login-box@HDMI-A-1",
     "lockscreen-login-box@Virtual-1",
@@ -93,7 +162,11 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+<<<<<<< HEAD
         background_color = "surface_variant"
+=======
+        background_color = "surface_container"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -104,6 +177,10 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+<<<<<<< HEAD
+=======
+        show_password_reveal = true
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -120,7 +197,11 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@VGA-1".settings]
+<<<<<<< HEAD
         background_color = "surface_variant"
+=======
+        background_color = "surface_container"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -131,6 +212,10 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+<<<<<<< HEAD
+=======
+        show_password_reveal = true
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -147,7 +232,11 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@Virtual-1".settings]
+<<<<<<< HEAD
         background_color = "surface_variant"
+=======
+        background_color = "surface_container"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -158,6 +247,10 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+<<<<<<< HEAD
+=======
+        show_password_reveal = true
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -165,16 +258,28 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
     box_height = 196.0
     box_width = 810.0
+<<<<<<< HEAD
     cx = 640.0
     cy = 538.0
     output = "WL-1"
     placement_height = 720.0
     placement_width = 1280.0
+=======
+    cx = 445.99993896484375
+    cy = 706.125
+    output = "WL-1"
+    placement_height = 945.0
+    placement_width = 892.0
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     rotation = 0.0
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+<<<<<<< HEAD
         background_color = "surface_variant"
+=======
+        background_color = "surface_container"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -185,10 +290,15 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+<<<<<<< HEAD
+=======
+        show_password_reveal = true
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
 
+<<<<<<< HEAD
 [plugin_settings."noctalia/screen_recorder"]
 directory = ""
 
@@ -201,6 +311,83 @@ font_family = "CozetteVector"
 password_style = "random"
 polkit_agent = true
 settings_show_advanced = false
+=======
+    [lockscreen_widgets.widget."lockscreen-login-box@X11-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 512.0
+    cy = 585.99932861328125
+    output = "X11-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@X11-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@winit"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 912.0
+    cy = 826.78515625
+    output = "winit"
+    placement_height = 1024.0
+    placement_width = 1824.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@winit".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugin_settings."imjustdoingmypart/niri-animations"]
+docked_placement = "floating"
+presets_dir = "~/.config/niri/animations/"
+
+[plugin_settings."noctalia/screen_recorder"]
+directory = ""
+
+[plugin_settings."umedbazarov/layout-fix"]
+dictionaries = "install"
+
+[plugins]
+enabled = [ "noctalia/translator", "noctalia/screen_recorder", "noctalia/wallhaven" ]
+
+[shell]
+corner_radius_scale = 0.5000000074505806
+font_family = "CozetteVector"
+niri_overview_type_to_launch_enabled = true
+password_style = "random"
+polkit_agent = true
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
     [shell.animation]
     speed = 0.70000001043081284
@@ -209,14 +396,27 @@ settings_show_advanced = false
     auto_sync = true
 
     [shell.launcher]
+<<<<<<< HEAD
     show_app_actions = true
 
     [shell.panel]
     launcher_placement = "attached"
+=======
+    compact = true
+    show_app_actions = true
+
+    [shell.panel]
+    clipboard_placement = "attached"
+    control_center_position = "center"
+    floating_offset = 0
+    launcher_placement = "attached"
+    launcher_position = "auto"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     open_near_click_clipboard = true
     open_near_click_control_center = true
     open_near_click_launcher = true
     open_near_click_wallpaper = true
+<<<<<<< HEAD
 
     [shell.screen_corners]
     size = 79
@@ -232,10 +432,30 @@ wallpaper_scheme = "m3-tonal-spot"
     [theme.templates]
     builtin_ids = [ "btop", "cava", "foot", "gtk3", "gtk4", "labwc", "qt" ]
     community_ids = [ "discord" ]
+=======
+    polkit_placement = "attached"
+    session_placement = "floating"
+    wallpaper_position = "center"
+
+    [shell.shadow]
+    alpha = 0.45999998971819878
+    direction = "center"
+
+[theme]
+builtin = "Gruvbox"
+community_palette = "Matecito"
+custom_palette = "4-ts"
+source = "community"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "cava", "foot", "qt" ]
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [wallpaper]
 directory = "/usr/share/wallpapers"
 directory_dark = "/usr/share/wallpapers"
+<<<<<<< HEAD
 
     [wallpaper.default]
     path = "/usr/share/wallpapers/moony-art3.png"
@@ -245,6 +465,18 @@ directory_dark = "/usr/share/wallpapers"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/usr/share/wallpapers/moony-art3.png"
+=======
+transition_duration = 2000
+
+    [wallpaper.default]
+    path = "/usr/share/wallpapers/Moony-art.png"
+
+    [wallpaper.last]
+    path = "/usr/share/wallpapers/Moony-art.png"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/usr/share/wallpapers/Moony-art.png"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
     [wallpaper.monitors.VGA-1]
     path = "/usr/share/wallpapers/moony-art3.png"
@@ -252,6 +484,7 @@ directory_dark = "/usr/share/wallpapers"
     [wallpaper.monitors.Virtual-1]
     path = "/usr/share/wallpapers/moony-art3.png"
 
+<<<<<<< HEAD
 [widget.Updater]
 glyph = "reload"
 tooltip = "Reloader"
@@ -260,6 +493,15 @@ type = "custom_button"
     [widget.Updater.actions]
     left = "exec labwc --reconfigure"
     right = "config-reload"
+=======
+[widget.audio_visualizer]
+bands = 56
+show_when_idle = true
+width = 150
+
+[widget.control-center]
+custom_image = ".config/neko2.svg"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 
 [widget.media]
 album_art_only = true
@@ -271,9 +513,12 @@ show_label = false
 [widget.recorder]
 type = "noctalia/screen_recorder:recorder"
 
+<<<<<<< HEAD
 [widget.spacer_2]
 type = "spacer"
 
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 [widget.taskbar]
 show_window_title = true
 
@@ -281,4 +526,8 @@ show_window_title = true
 drawer = true
 
 [widget.volume]
+<<<<<<< HEAD
 show_label = false
+=======
+show_label = false
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

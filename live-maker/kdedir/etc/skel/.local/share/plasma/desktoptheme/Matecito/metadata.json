@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kde-artists@kde.org",
+                "Name": "JMX369",
+            }
+        ],
+        "Category": "",
+        "Description": "Theme done in the Oxygen style",
+        "EnabledByDefault": true,
+        "Id": "oxygen",
+        "License": "GPL",
+        "Name": "Oxygen",
+        "Version": "6.30.0",
+        "Website": "https://www.kde.org/"
+    },
+    "X-Plasma-API": "5.0"
+}

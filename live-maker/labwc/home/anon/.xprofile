@@ -20,4 +20,7 @@ else
         chmod 600 "$SSH_ENV"
     fi
 fi
+<<<<<<< HEAD
 
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)

@@ -1,8 +1,13 @@
+<<<<<<< HEAD
 <?xml version="1.0"?>
 <labwc_config>
 
   <!-- Themes -->
 
+=======
+<labwc_config>
+  <!-- Themes -->
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   <core>
     <gap>16</gap>
     <decoration>server</decoration>
@@ -10,6 +15,7 @@
     <reuseOutputMode>yes</reuseOutputMode>
   </core>
   <theme>
+<<<<<<< HEAD
     <name>noctalia</name>
     <cornerRadius>0</cornerRadius>
     <resistance>
@@ -20,6 +26,17 @@
     <dropShadows>yes</dropShadows>
     <dropShadowsOnTiled>yes</dropShadowsOnTiled>
 
+=======
+    <name>Matecito-openbox-themes</name>
+    <cornerRadius>4</cornerRadius>
+    <resistance>
+      <screenEdgeStrength>20</screenEdgeStrength>
+    </resistance>
+    <icon>Papirus-Dark</icon>
+    <maximizedDecoration>none</maximizedDecoration>
+    <dropShadows>yes</dropShadows>
+    <dropShadowsOnTiled>yes</dropShadowsOnTiled>
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     <font place="ActiveWindow">
       <name>CozetteVector</name>
       <size>11</size>
@@ -51,6 +68,7 @@
       <weight>normal</weight>
     </font>
   </theme>
+<<<<<<< HEAD
 
 
 
@@ -58,10 +76,16 @@
 
   <windowSwitcher preview="yes" outlines="yes">
     <osd style="thumbnail"/>
+=======
+  <!-- Thumbnail-based window switcher -->
+  <windowSwitcher preview="yes" outlines="yes">
+    <osd style="thumbnail" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   </windowSwitcher>
   <keyboard>
     <repeatRate>25</repeatRate>
     <repeatDelay>600</repeatDelay>
+<<<<<<< HEAD
 
    <!-- KeyBinds -->
 
@@ -136,6 +160,77 @@
     </keybind>
     <keybind key="W-Down">
       <action name="SnapToEdge" direction="down"/>
+=======
+    <!-- KeyBinds -->
+    <keybind key="W-t">
+      <action name="Execute" command="foot" />
+    </keybind>
+    <keybind key="W-e">
+      <action name="Execute" command="pcmanfm" />
+    </keybind>
+    <keybind key="W-b">
+      <action name="Execute" command="firefox" />
+    </keybind>
+    <keybind key="W-r">
+      <action name="Execute" command="labwc -r" />
+    </keybind>
+    <keybind key="W-x">
+      <action name="Execute" command="noctalia msg panel-toggle session" />
+    </keybind>
+    <keybind key="XF86AudioLowerVolume">
+      <action name="Execute" command="pamixer -d 5" />
+    </keybind>
+    <keybind key="XF86AudioRaiseVolume">
+      <action name="Execute" command="pamixer -i 5" />
+    </keybind>
+    <keybind key="W-d">
+      <action name="ToggleShowDesktop" />
+    </keybind>
+    <keybind key="W-f">
+      <action name="ToggleMaximize" />
+    </keybind>
+    <keybind key="F11">
+      <action name="ToggleFullscreen" />
+    </keybind>
+    <keybind key="Super_L" onRelease="yes">
+      <action name="Execute" command="noctalia msg panel-toggle launcher"/>
+    </keybind>
+    <keybind key="Print">
+      <action name="Execute" command="noctalia msg screenshot-region" />
+    </keybind>
+    <keybind key="A-Tab">
+      <action name="NextWindow" />
+    </keybind>
+    <keybind key="A-F4">
+      <action name="Close" />
+    </keybind>
+    <keybind key="W-q">
+      <action name="Close" />
+    </keybind>
+    <keybind key="A-Left">
+      <action name="MoveToEdge" direction="left" />
+    </keybind>
+    <keybind key="A-Right">
+      <action name="MoveToEdge" direction="right" />
+    </keybind>
+    <keybind key="A-Up">
+      <action name="MoveToEdge" direction="up" />
+    </keybind>
+    <keybind key="A-Down">
+      <action name="MoveToEdge" direction="down" />
+    </keybind>
+    <keybind key="W-Left">
+      <action name="SnapToEdge" direction="left" />
+    </keybind>
+    <keybind key="W-Right">
+      <action name="SnapToEdge" direction="right" />
+    </keybind>
+    <keybind key="W-Up">
+      <action name="SnapToEdge" direction="up" />
+    </keybind>
+    <keybind key="W-Down">
+      <action name="SnapToEdge" direction="down" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     </keybind>
     <keybind key="W-S-1">
       <action name="SendToDesktop">
@@ -188,6 +283,7 @@
       </action>
     </keybind>
     <keybind key="W-KP_7">
+<<<<<<< HEAD
       <action name="SnapToRegion" region="top-left"/>
     </keybind>
     <keybind key="W-KP_8">
@@ -231,15 +327,63 @@
     <region name="bottom-left" x="0%" y="50%" height="50%" width="50%"/>
     <region name="bottom" x="0%" y="50%" height="50%" width="100%"/>
     <region name="bottom-right" x="50%" y="50%" height="50%" width="50%"/>
+=======
+      <action name="SnapToRegion" region="top-left" />
+    </keybind>
+    <keybind key="W-KP_8">
+      <action name="SnapToRegion" region="top" />
+    </keybind>
+    <keybind key="W-KP_9">
+      <action name="SnapToRegion" region="top-right" />
+    </keybind>
+    <keybind key="W-KP_4">
+      <action name="SnapToRegion" region="left" />
+    </keybind>
+    <keybind key="W-KP_5">
+      <action name="SnapToRegion" region="center" />
+    </keybind>
+    <keybind key="W-KP_6">
+      <action name="SnapToRegion" region="right" />
+    </keybind>
+    <keybind key="W-KP_1">
+      <action name="SnapToRegion" region="bottom-left" />
+    </keybind>
+    <keybind key="W-KP_2">
+      <action name="SnapToRegion" region="bottom" />
+    </keybind>
+    <keybind key="W-KP_3">
+      <action name="SnapToRegion" region="bottom-right" />
+    </keybind>
+    <keybind key="W-F4">
+      <action name="None" />
+    </keybind>
+  </keyboard>
+  <!-- Desktop -->
+  <regions>
+    <region name="top-left" x="0%" y="0%" height="50%" width="50%" />
+    <region name="top" x="0%" y="0%" height="50%" width="100%" />
+    <region name="top-right" x="50%" y="0%" height="50%" width="50%" />
+    <region name="left" x="0%" y="0%" height="100%" width="50%" />
+    <region name="center" x="10%" y="10%" height="80%" width="80%" />
+    <region name="right" x="50%" y="0%" height="100%" width="50%" />
+    <region name="bottom-left" x="0%" y="50%" height="50%" width="50%" />
+    <region name="bottom" x="0%" y="50%" height="50%" width="100%" />
+    <region name="bottom-right" x="50%" y="50%" height="50%" width="50%" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   </regions>
   <focus>
     <followMouse>yes</followMouse>
     <raiseOnFocus>no</raiseOnFocus>
     <followMouseRequiresMovement>yes</followMouseRequiresMovement>
   </focus>
+<<<<<<< HEAD
 
   <snapping>
     <range inner="1" outer="1"/>
+=======
+  <snapping>
+    <range inner="1" outer="1" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     <topMaximize>no</topMaximize>
   </snapping>
   <desktops>
@@ -252,9 +396,13 @@
       <name>5</name>
     </names>
   </desktops>
+<<<<<<< HEAD
 
   <!-- Mouse -->
 
+=======
+  <!-- Mouse -->
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   <libinput>
     <device>
       <naturalScroll>no</naturalScroll>
@@ -263,6 +411,7 @@
     </device>
   </libinput>
   <mouse>
+<<<<<<< HEAD
     <default/>
     <doubleClickTime>500</doubleClickTime>
     <context name="Frame">
@@ -279,50 +428,101 @@
       </mousebind>
       <mousebind button="A-Right" action="Drag">
         <action name="Resize"/>
+=======
+    <default />
+    <doubleClickTime>500</doubleClickTime>
+    <context name="Frame">
+      <mousebind button="A-Left" action="Press">
+        <action name="Focus" />
+        <action name="Raise" />
+      </mousebind>
+      <mousebind button="A-Left" action="Drag">
+        <action name="Move" />
+      </mousebind>
+      <mousebind button="A-Right" action="Press">
+        <action name="Focus" />
+        <action name="Raise" />
+      </mousebind>
+      <mousebind button="A-Right" action="Drag">
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Top">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Left">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Right">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Bottom">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="TRCorner">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="BRCorner">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="TLCorner">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="BLCorner">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Resize"/>
+=======
+        <action name="Resize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="TitleBar">
       <mousebind button="Left" action="Press">
+<<<<<<< HEAD
         <action name="Focus"/>
         <action name="Raise"/>
       </mousebind>
@@ -330,40 +530,75 @@
         <action name="Focus"/>
         <action name="Raise"/>
         <action name="ShowMenu" menu="client-menu"/>
+=======
+        <action name="Focus" />
+        <action name="Raise" />
+      </mousebind>
+      <mousebind button="Right" action="Click">
+        <action name="Focus" />
+        <action name="Raise" />
+        <action name="ShowMenu" menu="client-menu" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Title">
       <mousebind button="Left" action="Drag">
+<<<<<<< HEAD
         <action name="Move"/>
       </mousebind>
       <mousebind button="Left" action="DoubleClick">
         <action name="ToggleMaximize"/>
+=======
+        <action name="Move" />
+      </mousebind>
+      <mousebind button="Left" action="DoubleClick">
+        <action name="ToggleMaximize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Maximize">
       <mousebind button="Left" action="Click">
+<<<<<<< HEAD
         <action name="Focus"/>
         <action name="Raise"/>
         <action name="ToggleMaximize"/>
+=======
+        <action name="Focus" />
+        <action name="Raise" />
+        <action name="ToggleMaximize" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="WindowMenu">
       <mousebind button="Left" action="Click">
+<<<<<<< HEAD
         <action name="ShowMenu" menu="client-menu"/>
+=======
+        <action name="ShowMenu" menu="client-menu" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Iconify">
       <mousebind button="Left" action="Click">
+<<<<<<< HEAD
         <action name="Iconify"/>
+=======
+        <action name="Iconify" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Close">
       <mousebind button="Left" action="Click">
+<<<<<<< HEAD
         <action name="Close"/>
+=======
+        <action name="Close" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Client">
       <mousebind button="Left" action="Press">
+<<<<<<< HEAD
         <action name="Focus"/>
         <action name="Raise"/>
       </mousebind>
@@ -374,10 +609,23 @@
       <mousebind button="Right" action="Press">
         <action name="Focus"/>
         <action name="Raise"/>
+=======
+        <action name="Focus" />
+        <action name="Raise" />
+      </mousebind>
+      <mousebind button="Middle" action="Press">
+        <action name="Focus" />
+        <action name="Raise" />
+      </mousebind>
+      <mousebind button="Right" action="Press">
+        <action name="Focus" />
+        <action name="Raise" />
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
       </mousebind>
     </context>
     <context name="Root">
       <mousebind button="Right" action="Press">
+<<<<<<< HEAD
         <action name="ShowMenu" menu="root-menu"/>
       </mousebind>
       <mousebind direction="W-Up" action="Scroll">
@@ -391,6 +639,19 @@
 
   <!-- Window Rule -->
 
+=======
+        <action name="ShowMenu" menu="root-menu" />
+      </mousebind>
+      <mousebind direction="W-Up" action="Scroll">
+        <action name="GoToDesktop" to="left" />
+      </mousebind>
+      <mousebind direction="W-Down" action="Scroll">
+        <action name="GoToDesktop" to="right" />
+      </mousebind>
+    </context>
+  </mouse>
+  <!-- Window Rule -->
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   <placement>
     <policy>cascade</policy>
   </placement>
@@ -405,5 +666,8 @@
     <center>yes</center>
     <float>yes</float>
   </windowRule>
+<<<<<<< HEAD
 
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 </labwc_config>

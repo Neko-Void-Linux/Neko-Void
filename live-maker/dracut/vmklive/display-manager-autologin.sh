@@ -21,6 +21,7 @@ if [ -d ${NEWROOT}/etc/gdm ]; then
     fi
 fi
 
+<<<<<<< HEAD
 # Configure sddm autologin for the kde iso.
 if [ -x ${NEWROOT}/usr/bin/sddm ]; then
     cat > ${NEWROOT}/etc/sddm.conf <<_EOF
@@ -28,6 +29,26 @@ if [ -x ${NEWROOT}/usr/bin/sddm ]; then
 User=${USERNAME}
 Session=plasma.desktop
 _EOF
+=======
+# Configure sddm autologin for plasma or lxqt-wayland (Wayland-only).
+if [ -x "${NEWROOT}/usr/bin/sddm" ]; then
+    SESSION=""
+
+    if [ -f "${NEWROOT}/usr/share/wayland-sessions/plasma.desktop" ]; then
+        SESSION="plasma.desktop"
+    elif [ -f "${NEWROOT}/usr/share/wayland-sessions/lxqt-wayland.desktop" ]; then
+        SESSION="lxqt-wayland.desktop"
+    fi
+
+    if [ -n "$SESSION" ]; then
+        mkdir -p "${NEWROOT}/etc/sddm.conf.d"
+        cat > "${NEWROOT}/etc/sddm.conf.d/autologin.conf" <<_EOF
+[Autologin]
+User=${USERNAME}
+Session=${SESSION}
+_EOF
+    fi
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 fi
 
 # Configure lightdm autologin.
@@ -57,8 +78,11 @@ if [ -r ${NEWROOT}/etc/lxdm/lxdm.conf ]; then
         sed -e "s,.*session.*=.*,session=/usr/bin/i3," -i ${NEWROOT}/etc/lxdm/lxdm.conf
     elif [ -x ${NEWROOT}/usr/bin/startlxde ]; then
         sed -e "s,.*session.*=.*,session=/usr/bin/startlxde," -i ${NEWROOT}/etc/lxdm/lxdm.conf
+<<<<<<< HEAD
     elif [ -x ${NEWROOT}/usr/bin/startlxqt ]; then
         sed -e "s,.*session.*=.*,session=/usr/bin/startlxqt," -i ${NEWROOT}/etc/lxdm/lxdm.conf
+=======
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     elif [ -x ${NEWROOT}/usr/bin/startfluxbox ]; then
         sed -e "s,.*session.*=.*,session=/usr/bin/startfluxbox," -i ${NEWROOT}/etc/lxdm/lxdm.conf
     fi

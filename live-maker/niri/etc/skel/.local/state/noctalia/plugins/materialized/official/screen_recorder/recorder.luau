@@ -6,13 +6,21 @@
 -- drives the recorder by writing to the "command" channel.
 --
 -- Click mapping:
+<<<<<<< HEAD
 --   Left click   - start/stop recording
+=======
+--   Left click   - stop an active capture, or start recording
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 --   Right click  - toggle replay buffer, or save replay (when one is running)
 --   Middle click - save replay buffer
 
 local state = "idle" -- idle | pending | recording | replay_pending | replaying
 local available = false
 local RECORDING_STATES = { "recording", "pending" }
+<<<<<<< HEAD
+=======
+local REPLAY_STATES = { "replaying", "replay_pending" }
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
 local PENDING_STATES = { "pending", "replay_pending" }
 
 local function send(action)
@@ -71,6 +79,11 @@ function onClick()
     if not available then return end
     if table.find(RECORDING_STATES, state) then
         send("stop")
+<<<<<<< HEAD
+=======
+    elseif table.find(REPLAY_STATES, state) then
+        send("replay-stop")
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
     elseif state == "idle" then
         send("start")
     end

@@ -1,7 +1,11 @@
 {
   "files": {
     "prismlauncher.json": "ad694e83718246da25f173e1bd354055",
+<<<<<<< HEAD
     "template.toml": "09cd0311c85cefbe8b7f9dbdd077221a"
+=======
+    "template.toml": "135e604b7c3456c08797b8902bfdf2ec"
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   },
   "version": 1
 }

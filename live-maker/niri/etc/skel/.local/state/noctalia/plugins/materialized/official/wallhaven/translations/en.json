@@ -15,6 +15,10 @@
   "filter_resolution": "Resolution",
   "filter_sort": "Sort",
   "loading": "Loading wallpapers…",
+<<<<<<< HEAD
+=======
+  "page_jump_tooltip": "Jump to page",
+>>>>>>> 804dc72d (improve lxqt, niri, labwc, KDE, improve keybings & port lxqt to wayland)
   "purity_nsfw": "NSFW",
   "purity_sfw": "SFW",
   "purity_sketchy": "Sketchy",
